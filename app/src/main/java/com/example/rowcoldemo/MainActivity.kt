@@ -21,6 +21,8 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.Alignment
+import androidx.compose.ui.layout.FirstBaseline
+import androidx.compose.ui.layout.LastBaseline
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -48,15 +50,19 @@ fun MainScreen(modifier: Modifier = Modifier) {
     Row {
 
         Text(
-            text = "Large Text",
-            modifier = Modifier.alignByBaseline(),
+            text = "Large Text\n\nMore Text",
+            modifier = Modifier.alignBy(FirstBaseline),
             fontSize = 40.sp,
             fontWeight = FontWeight.Bold
         )
 
         Text(
             text = "Small Text",
-            modifier = Modifier.alignByBaseline(),
+            modifier = Modifier.paddingFrom(
+                alignmentLine = FirstBaseline,
+                before = 80.dp,
+                after = 0.dp
+            ),
             fontSize = 32.sp,
             fontWeight = FontWeight.Bold
         )
