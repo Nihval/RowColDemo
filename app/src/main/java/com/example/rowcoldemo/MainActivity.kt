@@ -46,15 +46,14 @@ class MainActivity : ComponentActivity() {
 fun MainScreen(modifier: Modifier = Modifier) {
 
     Column(
-        horizontalAlignment = Alignment.End,
-        modifier = modifier.width(250.dp)
+        verticalArrangement = Arrangement.Bottom,
+        modifier = modifier.height(400.dp)
     ) {
         TextCell("1")
         TextCell("2")
         TextCell("3")
     }
 }
-
 
 
 @Composable
