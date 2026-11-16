@@ -45,23 +45,20 @@ class MainActivity : ComponentActivity() {
 @Composable
 fun MainScreen(modifier: Modifier = Modifier) {
 
-    Row(
-        modifier = modifier.height(300.dp)
-    ) {
+    Row {
 
-        TextCell(
-            "1",
-            Modifier.align(Alignment.Top)
+        Text(
+            text = "Large Text",
+            modifier = Modifier.alignByBaseline(),
+            fontSize = 40.sp,
+            fontWeight = FontWeight.Bold
         )
 
-        TextCell(
-            "2",
-            Modifier.align(Alignment.CenterVertically)
-        )
-
-        TextCell(
-            "3",
-            Modifier.align(Alignment.Bottom)
+        Text(
+            text = "Small Text",
+            modifier = Modifier.alignByBaseline(),
+            fontSize = 32.sp,
+            fontWeight = FontWeight.Bold
         )
     }
 }
