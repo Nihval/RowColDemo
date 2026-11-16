@@ -45,9 +45,9 @@ class MainActivity : ComponentActivity() {
 @Composable
 fun MainScreen(modifier: Modifier = Modifier) {
 
-    Column(
-        verticalArrangement = Arrangement.Bottom,
-        modifier = modifier.height(400.dp)
+    Row(
+        horizontalArrangement = Arrangement.SpaceAround,
+        modifier = modifier.fillMaxWidth()
     ) {
         TextCell("1")
         TextCell("2")
